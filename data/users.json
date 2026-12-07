@@ -1,0 +1,14 @@
+[
+    {
+        "login": "admin",
+        "hash": "$2y$10$\/DbiGxvuCMcZTaHJrkPU2e6nUs95L7btWcbS\/\/CloOqLNoyNvIzi.",
+        "role": "admin",
+        "date": "2026-12-07 22:11:40"
+    },
+    {
+        "login": "creeper",
+        "hash": "$2y$10$7Yq7JinnpYpXAllIY43bxOslRkclF443WX7jO2y9nrbTwg0zOMY22",
+        "role": "moderator",
+        "date": "2026-12-07 22:12:57"
+    }
+]
